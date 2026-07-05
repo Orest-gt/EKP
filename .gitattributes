@@ -1,0 +1,20 @@
+# Normalize line endings: treat text files consistently across platforms.
+* text=auto eol=lf
+
+# Explicitly mark common text formats.
+*.md    text
+*.markdown text
+*.yml   text
+*.yaml  text
+*.json  text
+*.txt   text
+*.editorconfig text
+
+# Binary assets should never be normalized or diffed as text.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.svg   text
+*.pdf   binary
+*.ico   binary
