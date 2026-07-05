@@ -1,0 +1,38 @@
+# This repository is documentation-first and has no build system yet.
+# The entries below pre-empt common cruft so it never gets committed.
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor and IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Environment and secrets — never commit these
+.env
+.env.*
+*.local
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Node tooling (used only for documentation linting)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*

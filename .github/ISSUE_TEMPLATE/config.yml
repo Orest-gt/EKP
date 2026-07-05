@@ -1,0 +1,7 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or discussion
+    url: https://github.com/Orest-gt/cognitive-os/discussions
+    about: >-
+      For open-ended questions and discussion, please use Discussions rather
+      than opening an issue.
