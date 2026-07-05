@@ -1,0 +1,6 @@
+# markdownlint-cli2 runner configuration.
+# Rule configuration lives in .markdownlint.yml and is merged automatically.
+
+# Directories and files excluded from linting.
+ignores:
+  - "node_modules/**"
