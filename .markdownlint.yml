@@ -1,0 +1,43 @@
+# markdownlint configuration
+# Rule reference: https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+# This file governs Markdown style across the repository and is enforced in CI.
+
+# Start from the default rule set, then override specific rules below.
+default: true
+
+# MD013 (line-length): prose line length is not enforced. Long URLs, tables,
+# and natural prose make a hard column limit more harmful than helpful here.
+MD013: false
+
+# MD024 (no-duplicate-heading): allow identical headings as long as they are not
+# siblings. Templates reuse section names (for example repeated "<Term>").
+MD024:
+  siblings_only: true
+
+# MD029 (ordered-list-item-prefix): ordered lists must use sequential numbering.
+MD029:
+  style: ordered
+
+# MD033 (no-inline-html): a small set of inline HTML tags is permitted so that
+# templates can carry authoring guidance in comments and use line breaks.
+MD033:
+  allowed_elements:
+    - br
+    - details
+    - summary
+
+# MD041 (first-line-heading): the first line of a file need not be a top-level
+# heading (front matter or comments may precede it).
+MD041: false
+
+# MD060 (table-column-style): do not require table pipes to be visually aligned.
+# Alignment is cosmetic and creates noisy diffs; content correctness is enough.
+MD060: false
+
+# MD046 (code-block-style): require fenced code blocks, not indented ones.
+MD046:
+  style: fenced
+
+# MD048 (code-fence-style): require backtick fences.
+MD048:
+  style: backtick
